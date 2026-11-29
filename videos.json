@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T22:17:09.862Z",
+  "updatedAt": "2026-11-29T22:18:48.265Z",
   "videos": [
     {
       "id": "mx2eg73aq82zw",
@@ -9,9 +9,9 @@
       "note": "套話公式",
       "addedAt": "2026-11-29T22:17:09.862Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-11-29T22:18:48.265Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
