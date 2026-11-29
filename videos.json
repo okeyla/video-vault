@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T22:19:54.429Z",
+  "updatedAt": "2026-11-29T22:25:56.102Z",
   "videos": [
     {
       "id": "mx2eg73aq82zw",
@@ -105,9 +105,9 @@
       "note": "內野高飛必死球（點棒不算）",
       "addedAt": "2026-11-26T23:26:28.237Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-11-29T22:25:56.102Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
