@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T22:15:03.150Z",
+  "updatedAt": "2026-11-29T22:17:09.862Z",
   "videos": [
+    {
+      "id": "mx2eg73aq82zw",
+      "url": "https://www.facebook.com/share/v/1FCUw1RwW7",
+      "platform": "facebook",
+      "note": "套話公式",
+      "addedAt": "2026-11-29T22:17:09.862Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mx2edhbir0pug",
       "url": "https://www.facebook.com/share/v/1Hrha9UBuM",
