@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T22:19:07.315Z",
+  "updatedAt": "2026-11-29T22:19:23.349Z",
   "videos": [
     {
       "id": "mx2eg73aq82zw",
@@ -45,9 +45,9 @@
       "note": "手機上日文輸入法2",
       "addedAt": "2026-11-28T10:15:55.263Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-11-29T22:19:23.349Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
