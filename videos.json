@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T22:19:38.626Z",
+  "updatedAt": "2026-11-29T22:19:50.597Z",
   "videos": [
     {
       "id": "mx2eg73aq82zw",
@@ -69,9 +69,9 @@
       "note": "講話有邏輯練習",
       "addedAt": "2026-11-28T06:04:11.044Z",
       "addedFrom": "電腦",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-11-29T22:19:50.597Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
