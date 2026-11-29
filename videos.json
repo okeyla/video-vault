@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T10:15:55.263Z",
+  "updatedAt": "2026-11-29T05:32:35.691Z",
   "videos": [
+    {
+      "id": "mx1ekb8qc6rj9",
+      "url": "https://www.threads.com/share/BAhOhW1F6k",
+      "platform": "threads",
+      "note": "馬斯克檢驗人",
+      "addedAt": "2026-11-29T05:32:35.690Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mx098tj3wdo8k",
       "url": "https://www.facebook.com/share/r/1EGQJTRm9X",
