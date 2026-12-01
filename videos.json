@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T15:34:26.342Z",
+  "updatedAt": "2026-12-01T14:22:47.733Z",
   "videos": [
+    {
+      "id": "mx4sduwkgi5sa",
+      "url": "https://www.facebook.com/share/v/1JDni7Pngb",
+      "platform": "facebook",
+      "note": "登山杖",
+      "addedAt": "2026-12-01T14:22:47.733Z",
+      "addedFrom": "電腦",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mx3fi52emr2z0",
       "url": "https://www.facebook.com/share/v/1Kea8EReRY",
