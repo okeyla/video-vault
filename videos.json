@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T06:08:38.944Z",
+  "updatedAt": "2026-12-02T13:31:28.834Z",
   "videos": [
+    {
+      "id": "mx65zpvm9bhps",
+      "url": "https://www.threads.com/share/BBLOJgnDhs",
+      "platform": "threads",
+      "note": "巴菲特金句",
+      "addedAt": "2026-12-02T13:31:28.834Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mx5q68f33ev0z",
       "url": "https://www.facebook.com/share/v/1DghV7CTPM",
