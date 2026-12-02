@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T02:36:39.664Z",
+  "updatedAt": "2026-12-02T02:37:05.010Z",
   "videos": [
     {
       "id": "mx5iiev7s2uc3",
@@ -33,9 +33,9 @@
       "note": "iOS捷徑",
       "addedAt": "2026-12-02T00:05:33.113Z",
       "addedFrom": "電腦",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-02T02:37:05.010Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
