@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T02:35:42.709Z",
+  "updatedAt": "2026-12-02T02:35:53.318Z",
   "videos": [
     {
       "id": "mx5iiev7s2uc3",
@@ -21,9 +21,9 @@
       "note": "阿姨的好",
       "addedAt": "2026-12-02T01:05:36.917Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-02T02:35:53.317Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
