@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T13:49:36.939Z",
+  "updatedAt": "2026-12-02T23:33:12.745Z",
   "videos": [
+    {
+      "id": "mx6rhju1qy3cd",
+      "url": "https://www.facebook.com/share/v/1DJtcQtiY2",
+      "platform": "facebook",
+      "note": "微積分",
+      "addedAt": "2026-12-02T23:33:12.745Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mx66n1grr545d",
       "url": "https://www.facebook.com/share/r/1Q92v49Rmr",
