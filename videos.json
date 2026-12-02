@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T03:05:12.738Z",
+  "updatedAt": "2026-12-02T06:08:38.944Z",
   "videos": [
+    {
+      "id": "mx5q68f33ev0z",
+      "url": "https://www.facebook.com/share/v/1DghV7CTPM",
+      "platform": "facebook",
+      "note": "買火險會希望火燒嗎比較不失火嗎",
+      "addedAt": "2026-12-02T06:08:38.944Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mx5jmbz6ndby4",
       "url": "https://www.instagram.com/p/Dgajz_ykwC_",
