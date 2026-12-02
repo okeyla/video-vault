@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T02:36:06.985Z",
+  "updatedAt": "2026-12-02T02:36:22.897Z",
   "videos": [
     {
       "id": "mx5iiev7s2uc3",
@@ -57,9 +57,9 @@
       "note": "心理帳戶轉移",
       "addedAt": "2026-11-30T15:34:26.342Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-02T02:36:22.897Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
