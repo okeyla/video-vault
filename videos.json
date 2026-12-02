@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T13:31:28.834Z",
+  "updatedAt": "2026-12-02T13:49:36.939Z",
   "videos": [
+    {
+      "id": "mx66n1grr545d",
+      "url": "https://www.facebook.com/share/r/1Q92v49Rmr",
+      "platform": "facebook",
+      "note": "日文輸入3",
+      "addedAt": "2026-12-02T13:49:36.939Z",
+      "addedFrom": "電腦",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mx65zpvm9bhps",
       "url": "https://www.threads.com/share/BBLOJgnDhs",
