@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T02:37:07.321Z",
+  "updatedAt": "2026-12-02T02:37:36.333Z",
   "videos": [
     {
       "id": "mx5iiev7s2uc3",
@@ -105,9 +105,9 @@
       "note": "馬斯克檢驗人",
       "addedAt": "2026-11-29T05:32:35.690Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-02T02:37:36.333Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
