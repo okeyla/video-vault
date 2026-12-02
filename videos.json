@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T14:22:47.733Z",
+  "updatedAt": "2026-12-02T00:05:33.113Z",
   "videos": [
+    {
+      "id": "mx5d7ad5v0gah",
+      "url": "https://www.threads.com/share/JJ_rMRLjo",
+      "platform": "threads",
+      "note": "iOS捷徑",
+      "addedAt": "2026-12-02T00:05:33.113Z",
+      "addedFrom": "電腦",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mx4sduwkgi5sa",
       "url": "https://www.facebook.com/share/v/1JDni7Pngb",
