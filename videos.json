@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T00:05:33.113Z",
+  "updatedAt": "2026-12-02T01:05:36.917Z",
   "videos": [
+    {
+      "id": "mx5fcj2sb82uq",
+      "url": "https://www.facebook.com/share/r/1VhVGkWoaL",
+      "platform": "facebook",
+      "note": "阿姨的好",
+      "addedAt": "2026-12-02T01:05:36.917Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mx5d7ad5v0gah",
       "url": "https://www.threads.com/share/JJ_rMRLjo",
