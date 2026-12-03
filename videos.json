@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:38:37.650Z",
+  "updatedAt": "2026-12-03T13:38:40.043Z",
   "videos": [
     {
       "id": "mx7la7jelcvst",
@@ -81,9 +81,9 @@
       "note": "巴菲特金句",
       "addedAt": "2026-12-02T13:31:28.834Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-03T13:38:40.043Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
