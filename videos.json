@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:37:05.066Z",
+  "updatedAt": "2026-12-03T13:37:28.001Z",
   "videos": [
     {
       "id": "mx7la7jelcvst",
@@ -33,9 +33,9 @@
       "note": "部隊教的折棉被",
       "addedAt": "2026-12-03T05:20:45.139Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-03T13:37:28.001Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
