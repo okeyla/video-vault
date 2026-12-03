@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:37:30.496Z",
+  "updatedAt": "2026-12-03T13:37:46.543Z",
   "videos": [
     {
       "id": "mx7la7jelcvst",
@@ -45,9 +45,9 @@
       "note": "日本退稅",
       "addedAt": "2026-12-03T05:17:34.840Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-03T13:37:46.543Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
