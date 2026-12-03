@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:35:58.858Z",
+  "updatedAt": "2026-12-03T13:36:17.016Z",
   "videos": [
     {
       "id": "mx7la7jelcvst",
@@ -21,9 +21,9 @@
       "note": "海倫公式vs秦九韶",
       "addedAt": "2026-12-03T13:21:28.750Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-03T13:36:17.016Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
