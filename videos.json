@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T23:33:12.745Z",
+  "updatedAt": "2026-12-03T05:17:34.840Z",
   "videos": [
+    {
+      "id": "mx73set36nawl",
+      "url": "https://www.instagram.com/reel/DgcSl8OhJqu",
+      "platform": "instagram",
+      "note": "日本退稅",
+      "addedAt": "2026-12-03T05:17:34.840Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mx6rhju1qy3cd",
       "url": "https://www.facebook.com/share/v/1DJtcQtiY2",
