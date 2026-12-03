@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:21:28.751Z",
+  "updatedAt": "2026-12-03T13:27:18.699Z",
   "videos": [
+    {
+      "id": "mx7la7jelcvst",
+      "url": "https://www.facebook.com/share/v/1B6MQnWaLK",
+      "platform": "facebook",
+      "note": "心算平方根",
+      "addedAt": "2026-12-03T13:27:18.699Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mx7l2pimdr466",
       "url": "https://www.facebook.com/share/v/1A1RrztW6y",
