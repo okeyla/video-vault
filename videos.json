@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:38:40.043Z",
+  "updatedAt": "2026-12-03T23:20:52.836Z",
   "videos": [
+    {
+      "id": "mx86hjl0creg4",
+      "url": "https://www.facebook.com/share/v/18rG7Zm2iV",
+      "platform": "facebook",
+      "note": "閒談能力",
+      "addedAt": "2026-12-03T23:20:52.836Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mx7la7jelcvst",
       "url": "https://www.facebook.com/share/v/1B6MQnWaLK",
