@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T05:20:45.139Z",
+  "updatedAt": "2026-12-03T13:21:28.751Z",
   "videos": [
+    {
+      "id": "mx7l2pimdr466",
+      "url": "https://www.facebook.com/share/v/1A1RrztW6y",
+      "platform": "facebook",
+      "note": "海倫公式vs秦九韶",
+      "addedAt": "2026-12-03T13:21:28.750Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mx73whn763lq3",
       "url": "https://www.instagram.com/reel/DgZEUNqBeqk",
