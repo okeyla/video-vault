@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T01:53:07.914Z",
+  "updatedAt": "2026-12-04T03:00:53.404Z",
   "videos": [
+    {
+      "id": "mx8ech7gpmsho",
+      "url": "https://www.facebook.com/share/v/1JSP9AHdSn",
+      "platform": "facebook",
+      "note": "吹號角",
+      "addedAt": "2026-12-04T03:00:53.404Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mx8bxc965silb",
       "url": "https://www.threads.com/share/BAP_DXTren",
