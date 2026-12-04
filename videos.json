@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T23:20:52.836Z",
+  "updatedAt": "2026-12-04T01:53:07.914Z",
   "videos": [
+    {
+      "id": "mx8bxc965silb",
+      "url": "https://www.threads.com/share/BAP_DXTren",
+      "platform": "threads",
+      "note": "洋流怎麼記",
+      "addedAt": "2026-12-04T01:53:07.914Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mx86hjl0creg4",
       "url": "https://www.facebook.com/share/v/18rG7Zm2iV",
