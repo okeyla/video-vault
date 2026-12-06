@@ -176,10 +176,13 @@
   }
   function updatePreview() {
     const urls = parseInput();
-    const existing = new Set(data.videos.map(v => v.url));
+    const existing = new Map(data.videos.map(v => [v.url, v]));
     $('#addPreview').innerHTML = urls.map(u => {
       const p = VV.detectPlatform(u);
-      const dup = existing.has(u) ? ' <span class="status">已在清單</span>' : '';
+      const old = existing.get(u);
+      const dup = !old ? '' : old.status === 'downloaded'
+        ? ` <span class="status downloaded" title="${VV.escapeHtml(old.file || '')}">已下載過${old.downloadedAt ? '・' + VV.fmtDate(old.downloadedAt).slice(0, 10) : ''}</span>`
+        : ' <span class="status">已在清單・未下載</span>';
       return `<div class="row" style="gap:6px;flex-wrap:nowrap"><span class="badge ${p}">${VV.PLATFORMS[p].short}</span><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${VV.escapeHtml(u)}</span>${dup}</div>`;
     }).join('');
   }
@@ -189,8 +192,9 @@
     if (!urls.length) { toast('沒有找到網址', true); return; }
     const note = $('#addNote').value.trim();
     const device = cfg.device || VV.guessDevice();
-    let added = 0;
+    let added = 0, dupes = [];
     await mutate(d => {
+      dupes = d.videos.filter(v => urls.includes(v.url));
       const existing = new Set(d.videos.map(v => v.url));
       for (const url of urls) {
         if (existing.has(url)) continue;
@@ -207,7 +211,12 @@
       toast(`已加入 ${added} 筆` + (added < urls.length ? `（${urls.length - added} 筆重複略過）` : ''));
       $('#addInput').value = ''; $('#addNote').value = ''; updatePreview();
       history.replaceState(null, '', location.pathname);
-    } else if (!busy) toast('這些網址都已在清單中');
+    } else if (!busy) {
+      const v = dupes[0];
+      toast(v && v.status === 'downloaded'
+        ? `這部已經下載過（${VV.fmtDate(v.downloadedAt).slice(0, 10)}${v.file ? '，' + v.file.split(/[\\/]/).pop() : ''}）。要看它請把篩選改成「已下載」或「全部」`
+        : '這些網址已在清單中（未下載），請看「未下載」列表');
+    }
   }
 
   // ---------- 列表 ----------
