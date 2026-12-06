@@ -119,6 +119,7 @@
     <h3>設定</h3>
     <label class="field"><span>設定碼（從管理網站「設定 → 設定碼」複製）</span>
       <div class="row"><input type="text" id="importCode" class="grow" placeholder="VV1.…"><button type="button" class="btn small" id="btnImport">套用</button></div></label>
+    <p class="hint">要給手機或管理網站用：<button type="button" class="btn small ghost" id="btnExport">複製這台的設定碼</button>（含 Token，只傳給自己）</p>
     <details>
       <summary>GitHub 詳細設定</summary>
       <div class="grid2">
@@ -614,6 +615,12 @@
   $('#btnDefaultDir').onclick = () => {
     $('#settingsForm').download_dir.value = '';
     updateDirHint(true);
+  };
+  $('#btnExport').onclick = async () => {
+    if (!cfg.token) { toast('這台還沒有 Token，無法產生設定碼', true); return; }
+    const code = VV.exportConfigCode(cfg);
+    try { await navigator.clipboard.writeText(code); toast('設定碼已複製'); }
+    catch { prompt('複製這段設定碼：', code); }
   };
   $('#btnImport').onclick = () => {
     try {
