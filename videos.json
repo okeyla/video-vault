@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T00:15:17.729Z",
+  "updatedAt": "2026-12-06T00:15:32.877Z",
   "videos": [
     {
       "id": "mxb2vfkqc9byn",
@@ -57,9 +57,9 @@
       "note": "閒談能力",
       "addedAt": "2026-12-03T23:20:52.836Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-06T00:15:32.877Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
