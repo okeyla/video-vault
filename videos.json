@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T13:49:09.951Z",
+  "updatedAt": "2026-12-06T13:51:36.957Z",
   "videos": [
+    {
+      "id": "mxbwh0qldan73",
+      "url": "https://www.youtube.com/watch?v=xDcQSpT8NL0",
+      "platform": "youtube",
+      "note": "PLL上左+右下互換",
+      "addedAt": "2026-12-06T13:51:36.957Z",
+      "addedFrom": "IMX500",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mxbwdvb37j1n2",
       "url": "https://www.youtube.com/watch?v=vAjAkbCbDkg",
