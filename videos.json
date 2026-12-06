@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T00:15:50.900Z",
+  "updatedAt": "2026-12-06T00:16:17.829Z",
   "videos": [
     {
       "id": "mxb2vfkqc9byn",
@@ -45,9 +45,9 @@
       "note": "洋流怎麼記",
       "addedAt": "2026-12-04T01:53:07.914Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-06T00:16:17.829Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
