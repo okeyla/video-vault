@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T13:51:36.957Z",
+  "updatedAt": "2026-12-06T14:11:40.323Z",
   "videos": [
     {
       "id": "mxbwh0qldan73",
@@ -9,10 +9,10 @@
       "note": "PLL上左+右下互換",
       "addedAt": "2026-12-06T13:51:36.957Z",
       "addedFrom": "IMX500",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
-      "file": null
+      "status": "downloaded",
+      "downloadedAt": "2026-12-06T14:11:40.323Z",
+      "downloadedOn": "IMX500",
+      "file": "D:\\300.Archive檔案\\VideoVault\\youtube\\2026-12-06 PLL上左+右下互換.mp4"
     },
     {
       "id": "mxbwdvb37j1n2",
