@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T00:03:00.891Z",
+  "updatedAt": "2026-12-06T00:15:17.729Z",
   "videos": [
     {
       "id": "mxb2vfkqc9byn",
@@ -33,9 +33,9 @@
       "note": "吹號角",
       "addedAt": "2026-12-04T03:00:53.404Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-06T00:15:17.729Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
