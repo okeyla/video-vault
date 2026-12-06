@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T00:16:59.606Z",
+  "updatedAt": "2026-12-06T00:18:35.689Z",
   "videos": [
     {
       "id": "mxb2vfkqc9byn",
@@ -9,10 +9,10 @@
       "note": "轉魔方的第一課",
       "addedAt": "2026-12-06T00:03:00.891Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
-      "file": null
+      "status": "downloaded",
+      "downloadedAt": "2026-12-06T00:18:35.689Z",
+      "downloadedOn": "IMX500",
+      "file": "D:\\300.Archive檔案\\VideoVault\\youtube\\2026-12-06 轉魔方的第一課.mp4"
     },
     {
       "id": "mx8sj31hov4ni",
