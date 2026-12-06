@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T09:37:56.261Z",
+  "updatedAt": "2026-12-06T00:03:00.891Z",
   "videos": [
+    {
+      "id": "mxb2vfkqc9byn",
+      "url": "https://www.youtube.com/watch?v=pFAesA5Rt0Y",
+      "platform": "youtube",
+      "note": "轉魔方的第一課",
+      "addedAt": "2026-12-06T00:03:00.891Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mx8sj31hov4ni",
       "url": "https://www.instagram.com/reel/DgcwoojhT52",
