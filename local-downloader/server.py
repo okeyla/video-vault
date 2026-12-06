@@ -855,6 +855,17 @@ class Handler(BaseHTTPRequestHandler):
             self.send_json({"error": str(e)}, 400)
 
 
+def videovault_running() -> bool:
+    """連接埠被占用時，確認占用的是不是 VideoVault 自己（避免開到別的網站）。"""
+    import urllib.request
+    try:
+        req = urllib.request.Request(f"http://{HOST}:{PORT}/api/jobs", headers={"X-VideoVault": "1"})
+        with urllib.request.urlopen(req, timeout=2) as r:
+            return "jobs" in json.loads(r.read().decode("utf-8"))
+    except Exception:
+        return False
+
+
 def main():
     missing = sync_shared()
     if missing:
@@ -870,8 +881,13 @@ def main():
     try:
         httpd = ThreadingHTTPServer((HOST, PORT), Handler)
     except OSError:
-        print(f"連接埠 {PORT} 已被使用，可能已經啟動過了。直接開啟瀏覽器。")
-        webbrowser.open(f"http://{HOST}:{PORT}/")
+        if videovault_running():
+            print(f"VideoVault 已經在執行了，直接開啟瀏覽器。")
+            webbrowser.open(f"http://{HOST}:{PORT}/")
+        else:
+            print(f"連接埠 {PORT} 被其他程式占用了（不是 VideoVault），所以無法啟動。")
+            print(f"請先關掉占用 {PORT} 的程式（例如其他專案的預覽伺服器），再執行一次 start.bat。")
+            input("按 Enter 結束…")
         return
     url = f"http://{HOST}:{PORT}/"
     print(f"VideoVault 本地下載站：{url}")
