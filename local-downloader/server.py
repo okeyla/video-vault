@@ -500,7 +500,10 @@ def single_video_url(url: str) -> str:
     return f"https://www.youtube.com/watch?v={m.group(1)}" if m else url
 
 
-FRAGMENT_RE = re.compile(r"\.f\d+\.\w+$|\.temp\.\w+$", re.I)  # yt-dlp 合併前的暫存片段
+# yt-dlp 合併前的暫存片段：.f137.mp4、.f140-1.m4a、.f399-drc.mp4、.temp.mp4
+FRAGMENT_RE = re.compile(r"\.f[\w-]*\d[\w-]*\.\w+$|\.temp\.\w+$", re.I)
+QUIET_SECONDS = 20     # 成品檔要靜止這麼久才搬（yt-dlp 合併後還會嵌入縮圖、中繼資料）
+SIBLING_IDLE = 90      # 同一部影片的其他暫存檔，超過這麼久沒動才當作殘留
 
 
 def watch_worker(job_id: str, platform: str, note: str, match: str, hours: float = 3):
@@ -517,10 +520,23 @@ def watch_worker(job_id: str, platform: str, note: str, match: str, hours: float
         for d in places:
             # 也看一層子資料夾：Parabolic 下載播放清單時會另開一個以清單命名的資料夾
             hits += [f for f in files_in(d, depth=1) if match in f.name]
-        busy = [f for f in hits if f.suffix.lower() in PARTIAL_EXT | {".ytdl"} or FRAGMENT_RE.search(f.name)]
-        videos = [f for f in hits if f not in busy and f.suffix.lower() in VIDEO_EXT]
-        sizes = {str(f): f.stat().st_size for f in videos}
-        stable = videos and sizes == last_sizes and all(sizes.values())
+        now = time.time()
+
+        def mtime(f: Path) -> float:
+            try:
+                return f.stat().st_mtime
+            except OSError:
+                return now
+
+        videos = [f for f in hits if f.suffix.lower() in VIDEO_EXT and not FRAGMENT_RE.search(f.name)]
+        # 片段、音軌、縮圖、.part 還在變動 → Parabolic 還在合併 / 後製，不能動成品檔
+        busy = [f for f in hits if f not in videos and now - mtime(f) < SIBLING_IDLE]
+        try:
+            sizes = {str(f): (f.stat().st_size, f.stat().st_mtime) for f in videos}
+        except OSError:
+            sizes = {}
+        stable = (bool(sizes) and sizes == last_sizes and all(sz for sz, _ in sizes.values())
+                  and all(now - mt >= QUIET_SECONDS for _, mt in sizes.values()))
         last_sizes = sizes
         if stable and not busy:
             f = max(videos, key=lambda x: x.stat().st_size)
