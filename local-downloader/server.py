@@ -588,9 +588,42 @@ def open_parabolic(url: str) -> str:
     exe = cfg["parabolic_exe"]
     if not Path(exe).is_file():
         raise FileNotFoundError(f"找不到 Parabolic：{exe}")
+    # Parabolic 已經開著時再啟動第二個會當掉（兩個搶同一個 app.log）→ 改成把現有視窗叫到前面
+    hwnds = process_windows(Path(exe).name)
+    if hwnds is not None:
+        if hwnds:
+            force_foreground(hwnds[0])
+        return "Parabolic 已經開著：請按「新增下載」，網址已複製，按 Ctrl+V 貼上"
     # Parabolic 會讀取啟動參數中的網址；即使沒吃到參數，網頁端也已把網址放進剪貼簿，新增下載視窗會自動帶入
     subprocess.Popen([exe, single_video_url(url)], cwd=str(Path(exe).parent))
     return "已開啟 Parabolic"
+
+
+def process_windows(exe_name: str) -> list | None:
+    """程式沒在執行回傳 None；有在執行就回傳它的可見主視窗（可能是空清單）。"""
+    try:
+        out = subprocess.run(["tasklist", "/FI", f"IMAGENAME eq {exe_name}", "/FO", "CSV", "/NH"],
+                             capture_output=True, text=True, creationflags=NO_WINDOW, timeout=10).stdout
+    except (OSError, subprocess.SubprocessError):
+        return None
+    pids = {int(m) for m in re.findall(r'^"[^"]+","(\d+)"', out, re.M)}
+    if not pids:
+        return None
+    import ctypes
+    from ctypes import wintypes
+    user32 = ctypes.windll.user32
+    found = []
+
+    @ctypes.WINFUNCTYPE(wintypes.BOOL, wintypes.HWND, wintypes.LPARAM)
+    def each(hwnd, _):
+        pid = wintypes.DWORD()
+        user32.GetWindowThreadProcessId(hwnd, ctypes.byref(pid))
+        if pid.value in pids and user32.GetWindowTextLengthW(hwnd) and not user32.GetWindow(hwnd, 4):  # 4 = GW_OWNER
+            found.append(hwnd)
+        return True
+
+    user32.EnumWindows(each, 0)
+    return found
 
 
 def browser_downloads_dir() -> Path:
