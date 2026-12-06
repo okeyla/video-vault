@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T14:16:16.511Z",
+  "updatedAt": "2026-12-06T14:17:30.869Z",
   "videos": [
     {
       "id": "mxbwh0qldan73",
@@ -33,10 +33,10 @@
       "note": "PLL換三邊(逆時針)",
       "addedAt": "2026-12-06T13:47:58.008Z",
       "addedFrom": "IMX500",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
-      "file": null
+      "status": "downloaded",
+      "downloadedAt": "2026-12-06T14:17:30.869Z",
+      "downloadedOn": "IMX500",
+      "file": "D:\\300.Archive檔案\\VideoVault\\youtube\\2026-12-06 PLL換三邊(逆時針).mp4"
     },
     {
       "id": "mxb2vfkqc9byn",
