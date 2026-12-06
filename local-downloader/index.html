@@ -329,6 +329,7 @@
     try {
       local = await api('/api/config');
       $('#serverBanner').classList.add('hidden');
+      useSavedGithub();
     } catch {
       $('#serverBanner').classList.remove('hidden');
     }
@@ -340,6 +341,18 @@
       mark(t.parabolic, 'Parabolic'),
       `<span>📁 ${VV.escapeHtml(local.config.download_dir)}</span>`,
     ].join('') : '';
+  }
+  // GitHub 設定以這台電腦的 config.json 為準；瀏覽器資料被清掉也能自動補回
+  function useSavedGithub() {
+    const g = local.config?.github || {};
+    if (g.owner && g.repo) {
+      cfg = { ...cfg, ...g, branch: g.branch || 'main', path: g.path || 'videos.json' };
+      VV.saveConfig(cfg);
+      store = new VV.GitHubStore(cfg);
+    } else if (cfg.owner && cfg.repo) {
+      // 舊版只存在瀏覽器 → 第一次連上時順便存進 config.json
+      api('/api/config', { github: cfg }).then(r => Object.assign(local, r)).catch(() => {});
+    }
   }
   async function loadList() {
     $('#setupBanner').classList.toggle('hidden', store.ready);
@@ -620,7 +633,7 @@
     if (local.config) {
       try {
         await api('/api/config', {
-          download_dir: f.download_dir.value, parabolic_exe: f.parabolic_exe.value, ytdlp_exe: f.ytdlp_exe.value,
+          github: cfg, download_dir: f.download_dir.value, parabolic_exe: f.parabolic_exe.value, ytdlp_exe: f.ytdlp_exe.value,
           cookies_from_browser: f.cookies_from_browser.value, concurrency: f.concurrency.value,
           collect_downloads: f.collect_downloads.checked, rename_files: f.rename_files.checked,
         });

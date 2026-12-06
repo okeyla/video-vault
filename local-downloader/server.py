@@ -79,7 +79,9 @@ DEFAULT_CONFIG = {
     "concurrency": 2,
     "collect_downloads": True,   # 網站下載完成後，把影片從瀏覽器「下載」資料夾搬進 download_dir
     "rename_files": True,        # 歸檔時把檔名改成「日期 備註」
+    "github": {},                # 儲存庫與 Token 存在這台電腦，不怕瀏覽器被清理軟體清掉
 }
+GITHUB_KEYS = ("owner", "repo", "branch", "path", "token", "device")
 
 NO_WINDOW = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 FILE_LOCK = threading.Lock()
@@ -170,6 +172,8 @@ def save_config(new: dict) -> dict:
     for key in ("auto_rank", "collect_downloads", "rename_files"):
         if key in new:
             cfg[key] = bool(new[key])
+    if isinstance(new.get("github"), dict):
+        cfg["github"] = {k: str(new["github"].get(k) or "").strip()[:300] for k in GITHUB_KEYS}
     if isinstance(new.get("sources"), list):
         cleaned, seen = [], set()
         for s in new["sources"]:

@@ -126,7 +126,7 @@ IG 有時需要登入才能下載：設定 → 進階的「登入 cookies 來源
 
 搬到新位置或新電腦後要注意：
 - 需要安裝 **Python 3**；YouTube 要用 Parabolic 的話也要安裝（yt-dlp 會用 Parabolic 內附的）。
-- GitHub Token 存在瀏覽器裡、不在資料夾內：換電腦或換瀏覽器要到「設定」重新貼一次**設定碼**。
+- GitHub 設定（含 Token）存在 `local-downloader/config.json`（不會上傳到 GitHub），瀏覽器資料被 CCleaner 等清掉也不受影響；複製資料夾時一起帶走 `config.json` 就不用重設。換電腦時到「設定」貼一次**設定碼**即可。
 - `config.json` 裡的儲存資料夾若在新電腦不存在，請到「設定」重新選。
 - 之後程式有更新時，複製出去的那份不會自動更新，要重新複製。
 
