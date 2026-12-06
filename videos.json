@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T13:47:58.008Z",
+  "updatedAt": "2026-12-06T13:49:09.951Z",
   "videos": [
+    {
+      "id": "mxbwdvb37j1n2",
+      "url": "https://www.youtube.com/watch?v=vAjAkbCbDkg",
+      "platform": "youtube",
+      "note": "PLL換三邊(順時針)",
+      "addedAt": "2026-12-06T13:49:09.951Z",
+      "addedFrom": "IMX500",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mxbwcbsoadds9",
       "url": "https://www.youtube.com/watch?v=tgyOSJuOeHM",
