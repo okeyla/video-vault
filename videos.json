@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T05:51:35.619Z",
+  "updatedAt": "2026-12-07T05:54:50.317Z",
   "videos": [
+    {
+      "id": "mxcuvqdooc2jn",
+      "url": "https://www.facebook.com/share/v/1BkcgCRCiR",
+      "platform": "facebook",
+      "note": "讀書吧",
+      "addedAt": "2026-12-07T05:54:50.317Z",
+      "addedFrom": "IMX500",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mxcurk5fycmui",
       "url": "https://www.facebook.com/share/v/1JWF3euYMt",
