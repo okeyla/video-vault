@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T15:44:35.950Z",
+  "updatedAt": "2026-12-07T15:44:47.652Z",
   "videos": [
     {
       "id": "mxdfvm8qhtb2u",
@@ -33,9 +33,9 @@
       "note": "讀書吧",
       "addedAt": "2026-12-07T05:54:50.317Z",
       "addedFrom": "IMX500",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-07T15:44:47.652Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
