@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T15:44:13.948Z",
+  "updatedAt": "2026-12-07T15:44:30.930Z",
   "videos": [
     {
       "id": "mxdfvm8qhtb2u",
@@ -21,9 +21,9 @@
       "note": "馬拉松怎麼練",
       "addedAt": "2026-12-07T15:13:45.354Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-07T15:44:30.930Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
