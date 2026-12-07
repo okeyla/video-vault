@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T15:45:07.974Z",
+  "updatedAt": "2026-12-07T15:45:23.514Z",
   "videos": [
     {
       "id": "mxdfvm8qhtb2u",
@@ -9,9 +9,9 @@
       "note": "跑完步伸展",
       "addedAt": "2026-12-07T15:42:36.890Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-07T15:45:23.514Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
