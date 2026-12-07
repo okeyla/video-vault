@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T15:44:50.886Z",
+  "updatedAt": "2026-12-07T15:45:01.198Z",
   "videos": [
     {
       "id": "mxdfvm8qhtb2u",
@@ -45,9 +45,9 @@
       "note": "聽證會的五道枷鎖",
       "addedAt": "2026-12-07T05:51:35.619Z",
       "addedFrom": "IMX500",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-07T15:45:01.198Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
