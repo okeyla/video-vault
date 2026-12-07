@@ -355,13 +355,18 @@
       api('/api/config', { github: cfg }).then(r => Object.assign(local, r)).catch(() => {});
     }
   }
-  async function loadList() {
+  let lastLoad = 0;
+  async function loadList(quiet = false) {
     $('#setupBanner').classList.toggle('hidden', store.ready);
     $('#readonlyBanner').classList.toggle('hidden', !store.ready || store.canWrite);
     $('#deviceLabel').textContent = '本地下載站' + (cfg.device ? '・' + cfg.device : '');
     if (!store.ready) { render(); return; }
-    $('#list').innerHTML = '<div class="empty">讀取中…</div>';
-    try { data = await store.load(); } catch (e) { toast(e.message, true); }
+    lastLoad = Date.now();
+    const before = new Set(data.videos.map(v => v.id));
+    if (!quiet) $('#list').innerHTML = '<div class="empty">讀取中…</div>';
+    try { data = await store.load(); } catch (e) { if (!quiet) toast(e.message, true); return; }
+    const fresh = data.videos.filter(v => !before.has(v.id) && v.status !== 'downloaded').length;
+    if (quiet && fresh) toast(`有 ${fresh} 部新影片加入清單`);
     const ids = new Set(data.videos.map(v => v.id));
     selected = new Set([...selected].filter(id => ids.has(id)));
     render();
@@ -793,7 +798,14 @@
     e.preventDefault();  // 按鈕在 label 裡，避免順便勾選
     deleteVideos([b.closest('.item').dataset.id]);
   });
-  $('#btnReload').onclick = loadList;
+  $('#btnReload').onclick = () => loadList();
+  // 在手機新增的影片：切回這個分頁時、以及每 2 分鐘，自動重新讀取清單
+  const autoReload = () => {
+    if (document.visibilityState === 'visible' && Date.now() - lastLoad > 15000) loadList(true);
+  };
+  document.addEventListener('visibilitychange', autoReload);
+  window.addEventListener('focus', autoReload);
+  setInterval(() => { if (Date.now() - lastLoad > 110000) autoReload(); }, 30000);
   function toggleFolderMenu(open) {
     $('#folderMenu').classList.toggle('hidden', !open);
     $('#btnFolder').setAttribute('aria-expanded', String(open));
