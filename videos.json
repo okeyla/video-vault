@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T04:27:49.333Z",
+  "updatedAt": "2026-12-07T05:51:35.619Z",
   "videos": [
+    {
+      "id": "mxcurk5fycmui",
+      "url": "https://www.facebook.com/share/v/1JWF3euYMt",
+      "platform": "facebook",
+      "note": "聽證會的五道枷鎖",
+      "addedAt": "2026-12-07T05:51:35.619Z",
+      "addedFrom": "IMX500",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mxcrrtudf2f9j",
       "url": "https://www.instagram.com/reel/DgnDEKmhKbE",
