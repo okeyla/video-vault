@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T15:10:11.708Z",
+  "updatedAt": "2026-12-08T23:42:57.102Z",
   "videos": [
+    {
+      "id": "mxfch6q4xyie9",
+      "url": "https://www.facebook.com/share/r/1EEePPmLSt",
+      "platform": "facebook",
+      "note": "安頓自己",
+      "addedAt": "2026-12-08T23:42:57.102Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mxet2t56ru6h9",
       "url": "https://www.facebook.com/reel/1487650849411038",
