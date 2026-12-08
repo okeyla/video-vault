@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T14:12:25.418Z",
+  "updatedAt": "2026-12-08T14:15:35.652Z",
   "videos": [
+    {
+      "id": "mxes7k6ci8e7c",
+      "url": "https://www.facebook.com/share/r/1JKLNnKmrc",
+      "platform": "facebook",
+      "note": "薄角度打球",
+      "addedAt": "2026-12-08T14:15:35.652Z",
+      "addedFrom": "IMX500",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mxes3he2vi3sx",
       "url": "https://www.facebook.com/share/r/1A5dZmtgaV",
