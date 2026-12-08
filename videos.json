@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T14:39:53.610Z",
+  "updatedAt": "2026-12-08T15:10:11.708Z",
   "videos": [
     {
       "id": "mxet2t56ru6h9",
@@ -9,9 +9,9 @@
       "note": "逆轉衰老",
       "addedAt": "2026-12-08T14:39:53.610Z",
       "addedFrom": "IMX500",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-08T15:10:11.708Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
