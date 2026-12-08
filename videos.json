@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T14:33:18.558Z",
+  "updatedAt": "2026-12-08T14:33:25.899Z",
   "videos": [
     {
       "id": "mxesstsfowgtw",
@@ -33,9 +33,9 @@
       "note": "金剛經的無相",
       "addedAt": "2026-12-08T14:20:22.690Z",
       "addedFrom": "IMX500",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-08T14:33:25.899Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
