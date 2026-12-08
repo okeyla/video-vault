@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T14:33:38.739Z",
+  "updatedAt": "2026-12-08T14:33:44.456Z",
   "videos": [
     {
       "id": "mxesstsfowgtw",
@@ -57,9 +57,9 @@
       "note": "大角度打球",
       "addedAt": "2026-12-08T14:12:25.418Z",
       "addedFrom": "IMX500",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-08T14:33:44.456Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
