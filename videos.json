@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T15:45:43.738Z",
+  "updatedAt": "2026-12-08T01:15:45.153Z",
   "videos": [
+    {
+      "id": "mxe0coe8x1j8d",
+      "url": "https://www.facebook.com/share/v/1BGoN4LDEK",
+      "platform": "facebook",
+      "note": "記口訣",
+      "addedAt": "2026-12-08T01:15:45.153Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mxdfvm8qhtb2u",
       "url": "https://www.instagram.com/reel/DgYjJ59z1Bs",
