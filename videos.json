@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T14:33:47.737Z",
+  "updatedAt": "2026-12-08T14:33:55.094Z",
   "videos": [
     {
       "id": "mxesstsfowgtw",
@@ -81,9 +81,9 @@
       "note": "記口訣",
       "addedAt": "2026-12-08T01:15:45.153Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-08T14:33:55.094Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
