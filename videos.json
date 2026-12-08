@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T14:33:08.821Z",
+  "updatedAt": "2026-12-08T14:33:15.886Z",
   "videos": [
     {
       "id": "mxesstsfowgtw",
@@ -21,9 +21,9 @@
       "note": "金剛經的無我",
       "addedAt": "2026-12-08T14:24:44.207Z",
       "addedFrom": "IMX500",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-08T14:33:15.886Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
