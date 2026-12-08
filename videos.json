@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T14:32:07.887Z",
+  "updatedAt": "2026-12-08T14:33:05.443Z",
   "videos": [
     {
       "id": "mxesstsfowgtw",
@@ -9,9 +9,9 @@
       "note": "降低心律4法",
       "addedAt": "2026-12-08T14:32:07.887Z",
       "addedFrom": "IMX500",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-08T14:33:05.443Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
