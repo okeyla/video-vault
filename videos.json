@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T01:09:59.014Z",
+  "updatedAt": "2026-12-10T06:06:50.101Z",
   "videos": [
+    {
+      "id": "mxh5mprp6co5f",
+      "url": "https://www.facebook.com/share/v/19Jhn5sNsJ",
+      "platform": "facebook",
+      "note": "錢是底氣",
+      "addedAt": "2026-12-10T06:06:50.101Z",
+      "addedFrom": "IMX500",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mxgv0yn85wi5x",
       "url": "https://www.threads.com/share/BAgMkfuX1v",
