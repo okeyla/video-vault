@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T06:06:50.101Z",
+  "updatedAt": "2026-12-10T09:13:08.976Z",
   "videos": [
+    {
+      "id": "mxhcabfz51uqa",
+      "url": "https://www.facebook.com/share/v/19nPY9LQvt",
+      "platform": "facebook",
+      "note": "財富自由永遠不夠",
+      "addedAt": "2026-12-10T09:13:08.975Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mxh5mprp6co5f",
       "url": "https://www.facebook.com/share/v/19Jhn5sNsJ",
