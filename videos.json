@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T06:52:49.812Z",
+  "updatedAt": "2026-12-12T06:54:02.796Z",
   "videos": [
     {
       "id": "mxk25kiaykyz0",
@@ -9,9 +9,9 @@
       "note": "生活小妙招",
       "addedAt": "2026-12-12T06:52:49.812Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-12T06:54:02.796Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
