@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T02:43:45.376Z",
+  "updatedAt": "2026-12-12T06:52:49.812Z",
   "videos": [
+    {
+      "id": "mxk25kiaykyz0",
+      "url": "https://www.facebook.com/share/r/1DhmnbRns9",
+      "platform": "facebook",
+      "note": "生活小妙招",
+      "addedAt": "2026-12-12T06:52:49.812Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mxjt99b3dlci7",
       "url": "https://www.instagram.com/reel/DgcnO7wkrG0",
