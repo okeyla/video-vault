@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T06:55:56.020Z",
+  "updatedAt": "2026-12-12T06:56:02.665Z",
   "videos": [
     {
       "id": "mxk25kiaykyz0",
@@ -81,9 +81,9 @@
       "note": "做卡片",
       "addedAt": "2026-12-09T06:58:36.873Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-12T06:56:02.665Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
