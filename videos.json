@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T06:54:27.840Z",
+  "updatedAt": "2026-12-12T06:55:11.454Z",
   "videos": [
     {
       "id": "mxk25kiaykyz0",
@@ -57,9 +57,9 @@
       "note": "錢是底氣",
       "addedAt": "2026-12-10T06:06:50.101Z",
       "addedFrom": "IMX500",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-12T06:55:11.454Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
