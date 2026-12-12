@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T06:56:24.245Z",
+  "updatedAt": "2026-12-12T06:56:57.770Z",
   "videos": [
     {
       "id": "mxk25kiaykyz0",
@@ -33,9 +33,9 @@
       "note": "Airtag",
       "addedAt": "2026-12-11T04:30:03.018Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-12T06:56:57.770Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
