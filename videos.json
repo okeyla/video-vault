@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T06:54:11.692Z",
+  "updatedAt": "2026-12-12T06:54:24.068Z",
   "videos": [
     {
       "id": "mxk25kiaykyz0",
@@ -45,9 +45,9 @@
       "note": "財富自由永遠不夠",
       "addedAt": "2026-12-10T09:13:08.975Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-12T06:54:24.068Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
