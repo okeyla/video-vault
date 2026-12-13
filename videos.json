@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T06:57:47.882Z",
+  "updatedAt": "2026-12-13T02:12:53.033Z",
   "videos": [
+    {
+      "id": "mxl7lep5th4pr",
+      "url": "https://www.facebook.com/share/v/1MdFL2ixo6",
+      "platform": "facebook",
+      "note": "同意+帶條件的同意",
+      "addedAt": "2026-12-13T02:12:53.033Z",
+      "addedFrom": "IMX500",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mxk25kiaykyz0",
       "url": "https://www.facebook.com/share/r/1DhmnbRns9",
