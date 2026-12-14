@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T02:17:31.703Z",
+  "updatedAt": "2026-12-14T04:06:21.449Z",
   "videos": [
+    {
+      "id": "mxmr36rr5tb6t",
+      "url": "https://www.threads.com/share/BApI6alrw8",
+      "platform": "threads",
+      "note": "",
+      "addedAt": "2026-12-14T04:06:21.448Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mxmn78dy9pjvg",
       "url": "https://www.instagram.com/reel/DgylGP8yFPt",
