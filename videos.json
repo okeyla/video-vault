@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T04:55:33.981Z",
+  "updatedAt": "2026-12-16T04:50:46.460Z",
   "videos": [
+    {
+      "id": "mxpnk0fw8c7pz",
+      "url": "https://www.threads.com/share/BAh5oEIZ1q",
+      "platform": "threads",
+      "note": "借愛給有愛的人",
+      "addedAt": "2026-12-16T04:50:46.460Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mxo8abmkk50id",
       "url": "https://www.facebook.com/share/r/18DjpV7UDM",
