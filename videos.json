@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T14:44:54.743Z",
+  "updatedAt": "2026-12-18T14:45:45.330Z",
   "videos": [
     {
       "id": "mxt3ki5cr6tnt",
@@ -33,9 +33,9 @@
       "note": "心機問句",
       "addedAt": "2026-12-18T07:20:55.023Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-18T14:45:45.330Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
