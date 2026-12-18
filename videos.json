@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T01:40:03.798Z",
+  "updatedAt": "2026-12-18T01:41:17.764Z",
   "videos": [
     {
       "id": "mxsb62e8z2a23",
@@ -69,9 +69,9 @@
       "note": "降噪耳機的秘密",
       "addedAt": "2026-12-15T04:55:33.981Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-18T01:41:17.764Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
