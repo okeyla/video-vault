@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T14:44:23.708Z",
+  "updatedAt": "2026-12-18T14:44:33.822Z",
   "videos": [
     {
       "id": "mxt3ki5cr6tnt",
@@ -117,9 +117,9 @@
       "note": "大掃除",
       "addedAt": "2026-12-14T12:25:16.413Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-18T14:44:33.822Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
