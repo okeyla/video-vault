@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T14:47:12.526Z",
+  "updatedAt": "2026-12-18T14:48:08.418Z",
   "videos": [
     {
       "id": "mxt3ki5cr6tnt",
@@ -21,9 +21,9 @@
       "note": "收肛運動",
       "addedAt": "2026-12-18T11:56:36.664Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-18T14:48:08.418Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
