@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T01:27:18.944Z",
+  "updatedAt": "2026-12-18T01:39:53.587Z",
   "videos": [
     {
       "id": "mxsb62e8z2a23",
@@ -9,9 +9,9 @@
       "note": "台積電搞車用",
       "addedAt": "2026-12-18T01:27:18.944Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-18T01:39:53.587Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
