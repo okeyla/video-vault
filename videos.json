@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T14:49:34.978Z",
+  "updatedAt": "2026-12-18T14:49:59.595Z",
   "videos": [
     {
       "id": "mxt3ki5cr6tnt",
@@ -129,9 +129,9 @@
       "note": "",
       "addedAt": "2026-12-14T04:06:21.448Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-18T14:49:59.595Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
