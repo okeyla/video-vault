@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T14:44:33.822Z",
+  "updatedAt": "2026-12-18T14:44:54.743Z",
   "videos": [
     {
       "id": "mxt3ki5cr6tnt",
@@ -153,9 +153,9 @@
       "note": "同意+帶條件的同意",
       "addedAt": "2026-12-13T02:12:53.033Z",
       "addedFrom": "IMX500",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-18T14:44:54.743Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
