@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T14:49:09.123Z",
+  "updatedAt": "2026-12-18T14:49:34.978Z",
   "videos": [
     {
       "id": "mxt3ki5cr6tnt",
@@ -93,9 +93,9 @@
       "note": "借愛給有愛的人",
       "addedAt": "2026-12-16T04:50:46.460Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-18T14:49:34.978Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
