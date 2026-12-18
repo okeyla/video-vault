@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T15:08:30.430Z",
+  "updatedAt": "2026-12-18T01:27:18.944Z",
   "videos": [
+    {
+      "id": "mxsb62e8z2a23",
+      "url": "https://www.facebook.com/share/v/1GE3oji3hu",
+      "platform": "facebook",
+      "note": "台積電搞車用",
+      "addedAt": "2026-12-18T01:27:18.944Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mxrp29um8ng4q",
       "url": "https://www.threads.com/share/BAdHSCTI6V",
