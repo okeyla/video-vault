@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T14:45:43.676Z",
+  "updatedAt": "2026-12-19T14:45:52.657Z",
   "videos": [
+    {
+      "id": "mxuj4vipsk47i",
+      "url": "https://www.youtube.com/watch?v=e14nhdsZe-8",
+      "platform": "youtube",
+      "note": "兩段式OLL",
+      "addedAt": "2026-12-19T14:45:52.657Z",
+      "addedFrom": "IMX500",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mxuiikyvabigm",
       "url": "https://www.facebook.com/share/v/1HxUjES6jE",
