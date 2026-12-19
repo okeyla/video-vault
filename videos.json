@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T14:53:32.103Z",
+  "updatedAt": "2026-12-19T14:54:21.712Z",
   "videos": [
     {
       "id": "mxuj4vipsk47i",
@@ -9,9 +9,9 @@
       "note": "兩段式OLL",
       "addedAt": "2026-12-19T14:45:52.657Z",
       "addedFrom": "IMX500",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-19T14:54:21.712Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
