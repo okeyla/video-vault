@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T14:46:32.148Z",
+  "updatedAt": "2026-12-19T14:53:06.244Z",
   "videos": [
     {
       "id": "mxuj4vipsk47i",
@@ -21,9 +21,9 @@
       "note": "CR2032-CR2025-CR2016",
       "addedAt": "2026-12-19T14:28:32.551Z",
       "addedFrom": "IMX500",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-19T14:53:06.244Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
