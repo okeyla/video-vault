@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T14:53:08.624Z",
+  "updatedAt": "2026-12-19T14:53:30.171Z",
   "videos": [
     {
       "id": "mxuj4vipsk47i",
@@ -33,9 +33,9 @@
       "note": "四個反直覺",
       "addedAt": "2026-12-19T06:31:54.689Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-19T14:53:30.171Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
