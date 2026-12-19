@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T14:51:22.407Z",
+  "updatedAt": "2026-12-19T02:26:47.211Z",
   "videos": [
+    {
+      "id": "mxtsqecrx7rqh",
+      "url": "https://www.threads.com/share/JZ3vIq3ts",
+      "platform": "threads",
+      "note": "很會教",
+      "addedAt": "2026-12-19T02:26:47.211Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mxt3ki5cr6tnt",
       "url": "https://www.facebook.com/share/v/19oy1LYNek",
