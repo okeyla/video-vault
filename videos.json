@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T14:45:52.657Z",
+  "updatedAt": "2026-12-19T14:46:32.148Z",
   "videos": [
     {
       "id": "mxuj4vipsk47i",
@@ -18,7 +18,7 @@
       "id": "mxuiikyvabigm",
       "url": "https://www.facebook.com/share/v/1HxUjES6jE",
       "platform": "facebook",
-      "note": "",
+      "note": "CR2032-CR2025-CR2016",
       "addedAt": "2026-12-19T14:28:32.551Z",
       "addedFrom": "IMX500",
       "status": "pending",
