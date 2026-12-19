@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T15:25:06.392Z",
+  "updatedAt": "2026-12-19T15:26:44.731Z",
   "videos": [
     {
       "id": "mxukjbo8k49qp",
@@ -9,9 +9,9 @@
       "note": "兩段式PLL",
       "addedAt": "2026-12-19T15:25:06.392Z",
       "addedFrom": "IMX500",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-19T15:26:44.731Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
