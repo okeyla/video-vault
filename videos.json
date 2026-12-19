@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T02:37:54.790Z",
+  "updatedAt": "2026-12-19T06:31:54.689Z",
   "videos": [
+    {
+      "id": "mxu1hmptv65kp",
+      "url": "https://www.threads.com/share/F93VY0wVc",
+      "platform": "threads",
+      "note": "四個反直覺",
+      "addedAt": "2026-12-19T06:31:54.689Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mxtsqecrx7rqh",
       "url": "https://www.threads.com/share/JZ3vIq3ts",
