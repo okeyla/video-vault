@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T02:26:47.211Z",
+  "updatedAt": "2026-12-19T02:29:10.429Z",
   "videos": [
     {
       "id": "mxtsqecrx7rqh",
@@ -153,9 +153,9 @@
       "note": "把心率壓下來",
       "addedAt": "2026-12-14T02:17:31.702Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-19T02:29:10.429Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
