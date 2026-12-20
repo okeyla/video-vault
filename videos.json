@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T15:26:46.740Z",
+  "updatedAt": "2026-12-20T02:47:12.935Z",
   "videos": [
+    {
+      "id": "mxv8wisn4rf8z",
+      "url": "https://www.facebook.com/share/v/1EmSVt3E4T",
+      "platform": "facebook",
+      "note": "EP01開店算錢",
+      "addedAt": "2026-12-20T02:47:12.935Z",
+      "addedFrom": "IMX500",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mxukjbo8k49qp",
       "url": "https://www.youtube.com/watch?v=LRaNRApHMtA",
