@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T11:11:25.878Z",
+  "updatedAt": "2026-12-20T12:17:06.946Z",
   "videos": [
+    {
+      "id": "mxvt9f29gvfr2",
+      "url": "https://www.youtube.com/shorts/Hmm1yE7yYqM",
+      "platform": "youtube",
+      "note": "快速F2L",
+      "addedAt": "2026-12-20T12:17:06.946Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mxvqwy46nkrgm",
       "url": "https://www.threads.com/share/F_NEDdnHV",
