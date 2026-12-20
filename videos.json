@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T02:49:11.551Z",
+  "updatedAt": "2026-12-20T02:49:19.431Z",
   "videos": [
     {
       "id": "mxv8xmyx07li9",
@@ -21,9 +21,9 @@
       "note": "EP02想開店要先做甚麼",
       "addedAt": "2026-12-20T02:47:44.235Z",
       "addedFrom": "IMX500",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-20T02:49:19.431Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
