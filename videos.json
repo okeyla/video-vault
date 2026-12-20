@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T09:07:45.131Z",
+  "updatedAt": "2026-12-20T09:08:11.675Z",
   "videos": [
     {
       "id": "mxvlhjy5gcxgd",
@@ -21,9 +21,9 @@
       "note": "瑜珈五動作",
       "addedAt": "2026-12-20T03:50:25.582Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-20T09:08:11.675Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
