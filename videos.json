@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T12:24:29.813Z",
+  "updatedAt": "2026-12-20T13:03:44.969Z",
   "videos": [
+    {
+      "id": "mxvuxe14kwy9e",
+      "url": "https://www.facebook.com/share/r/198HoZE9es",
+      "platform": "facebook",
+      "note": "橡皮筋真好用",
+      "addedAt": "2026-12-20T13:03:44.969Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mxvtiws5ziv9j",
       "url": "https://www.threads.com/share/GBEdZxD__",
