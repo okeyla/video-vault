@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T02:47:12.935Z",
+  "updatedAt": "2026-12-20T02:47:44.235Z",
   "videos": [
+    {
+      "id": "mxv8x6y32ifz2",
+      "url": "https://www.facebook.com/share/r/1KmzXvbSpp",
+      "platform": "facebook",
+      "note": "EP02想開店要先做甚麼",
+      "addedAt": "2026-12-20T02:47:44.235Z",
+      "addedFrom": "IMX500",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mxv8wisn4rf8z",
       "url": "https://www.facebook.com/share/v/1EmSVt3E4T",
