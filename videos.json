@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T02:48:05.001Z",
+  "updatedAt": "2026-12-20T02:49:08.329Z",
   "videos": [
     {
       "id": "mxv8xmyx07li9",
@@ -9,9 +9,9 @@
       "note": "EP03甚麼是行銷",
       "addedAt": "2026-12-20T02:48:05.001Z",
       "addedFrom": "IMX500",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-20T02:49:08.329Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
