@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T09:08:14.135Z",
+  "updatedAt": "2026-12-20T11:11:25.878Z",
   "videos": [
+    {
+      "id": "mxvqwy46nkrgm",
+      "url": "https://www.threads.com/share/F_NEDdnHV",
+      "platform": "threads",
+      "note": "五建議給年輕的我",
+      "addedAt": "2026-12-20T11:11:25.878Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mxvlhjy5gcxgd",
       "url": "https://www.facebook.com/share/r/1AGYXPcmEs",
