@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T08:39:29.597Z",
+  "updatedAt": "2026-12-20T09:07:42.708Z",
   "videos": [
     {
       "id": "mxvlhjy5gcxgd",
@@ -9,9 +9,9 @@
       "note": "人生走上坡",
       "addedAt": "2026-12-20T08:39:29.597Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-20T09:07:42.708Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
