@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T14:33:24.022Z",
+  "updatedAt": "2026-12-22T14:33:36.420Z",
   "videos": [
     {
       "id": "mxyrme349ablq",
@@ -9,9 +9,9 @@
       "note": "最強大的心理暗示",
       "addedAt": "2026-12-22T13:54:31.504Z",
       "addedFrom": "IMX500",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-22T14:33:36.419Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
