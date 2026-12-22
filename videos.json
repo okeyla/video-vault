@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T05:20:59.145Z",
+  "updatedAt": "2026-12-22T05:57:12.939Z",
   "videos": [
+    {
+      "id": "mxyakkfe285c9",
+      "url": "https://www.facebook.com/share/r/1Cke8HZEyj",
+      "platform": "facebook",
+      "note": "英文同字讀音不同意義不同",
+      "addedAt": "2026-12-22T05:57:12.939Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mxy7o2yt14u84",
       "url": "https://www.instagram.com/reel/DhIs1Gzz1-R",
