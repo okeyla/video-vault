@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T14:33:56.198Z",
+  "updatedAt": "2026-12-22T15:04:52.642Z",
   "videos": [
+    {
+      "id": "mxyu4v4y7hpdu",
+      "url": "https://www.facebook.com/share/r/1A9ispMoyk",
+      "platform": "facebook",
+      "note": "老外常用的副詞",
+      "addedAt": "2026-12-22T15:04:52.642Z",
+      "addedFrom": "IMX500",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mxyrme349ablq",
       "url": "https://www.facebook.com/share/v/1JWZYYPXKT",
