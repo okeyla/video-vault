@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T15:04:52.642Z",
+  "updatedAt": "2026-12-22T15:05:01.299Z",
   "videos": [
     {
       "id": "mxyu4v4y7hpdu",
@@ -37,18 +37,6 @@
       "downloadedAt": "2026-12-22T14:33:56.198Z",
       "downloadedOn": "IMX500",
       "file": "D:\\300.Archive檔案\\VideoVault\\instagram\\2026-12-22 英文情話.mp4"
-    },
-    {
-      "id": "mxybfe7yh3vw7",
-      "url": "https://www.instagram.com/reel/DgzeNx3BcMi",
-      "platform": "instagram",
-      "note": "一堆射",
-      "addedAt": "2026-12-22T06:21:11.231Z",
-      "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
-      "file": null
     },
     {
       "id": "mxyawnpx2c94z",
