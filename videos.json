@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T00:27:27.928Z",
+  "updatedAt": "2026-12-22T00:27:47.171Z",
   "videos": [
     {
       "id": "mxx24i7f0733x",
@@ -33,9 +33,9 @@
       "note": "瘦肚子正確練法",
       "addedAt": "2026-12-20T13:19:36.218Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-22T00:27:47.171Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
