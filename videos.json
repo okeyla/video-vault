@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T05:20:38.075Z",
+  "updatedAt": "2026-12-22T05:20:56.799Z",
   "videos": [
     {
       "id": "mxy7o2yt14u84",
@@ -21,9 +21,9 @@
       "note": "擁抱不確定",
       "addedAt": "2026-12-22T03:28:56.815Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-22T05:20:56.799Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
