@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T05:57:12.939Z",
+  "updatedAt": "2026-12-22T06:06:37.077Z",
   "videos": [
+    {
+      "id": "mxyawnpx2c94z",
+      "url": "https://www.facebook.com/share/r/1HTFpJ93y8",
+      "platform": "facebook",
+      "note": "錢換萬物易-萬物換錢難",
+      "addedAt": "2026-12-22T06:06:37.077Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mxyakkfe285c9",
       "url": "https://www.facebook.com/share/r/1Cke8HZEyj",
