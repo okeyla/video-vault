@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T00:28:43.756Z",
+  "updatedAt": "2026-12-22T00:29:30.888Z",
   "videos": [
     {
       "id": "mxx24i7f0733x",
@@ -81,9 +81,9 @@
       "note": "五建議給年輕的我",
       "addedAt": "2026-12-20T11:11:25.878Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-22T00:29:30.888Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
