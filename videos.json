@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T15:05:01.299Z",
+  "updatedAt": "2026-12-23T08:59:03.683Z",
   "videos": [
+    {
+      "id": "mxzwi9vn40m0s",
+      "url": "https://www.facebook.com/share/r/1d87wJmieN",
+      "platform": "facebook",
+      "note": "高級英語",
+      "addedAt": "2026-12-23T08:59:03.683Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mxyu4v4y7hpdu",
       "url": "https://www.facebook.com/share/r/1A9ispMoyk",
