@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T14:19:09.414Z",
+  "updatedAt": "2026-12-23T14:20:19.954Z",
   "videos": [
+    {
+      "id": "my07zfjmhhfm5",
+      "url": "https://www.facebook.com/share/v/1AJz9aewkM",
+      "platform": "facebook",
+      "note": "成功人士潛規則",
+      "addedAt": "2026-12-23T14:20:19.954Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "my07xx45rls00",
       "url": "https://www.facebook.com/share/r/1ECTW2Y3PB",
