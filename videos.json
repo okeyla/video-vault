@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T07:23:41.276Z",
+  "updatedAt": "2026-12-24T23:25:45.775Z",
   "videos": [
     {
       "id": "my18jh3vju61e",
@@ -33,9 +33,9 @@
       "note": "成功人士潛規則",
       "addedAt": "2026-12-23T14:20:19.954Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-24T23:25:45.775Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
