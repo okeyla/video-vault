@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T23:26:59.106Z",
+  "updatedAt": "2026-12-24T23:28:02.761Z",
   "videos": [
     {
       "id": "my18jh3vju61e",
@@ -21,9 +21,9 @@
       "note": "Claude指引",
       "addedAt": "2026-12-24T06:49:28.099Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-24T23:28:02.761Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
