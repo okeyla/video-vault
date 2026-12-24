@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T23:25:49.244Z",
+  "updatedAt": "2026-12-24T23:25:55.793Z",
   "videos": [
     {
       "id": "my18jh3vju61e",
@@ -45,9 +45,9 @@
       "note": "給個誘因",
       "addedAt": "2026-12-23T14:19:09.414Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-24T23:25:55.793Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
