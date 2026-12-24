@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T23:26:42.180Z",
+  "updatedAt": "2026-12-24T23:26:56.337Z",
   "videos": [
     {
       "id": "my18jh3vju61e",
@@ -57,9 +57,9 @@
       "note": "HowToMakeRich",
       "addedAt": "2026-12-23T12:03:18.953Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-24T23:26:56.337Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
