@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T23:26:28.232Z",
+  "updatedAt": "2026-12-24T23:26:39.520Z",
   "videos": [
     {
       "id": "my18jh3vju61e",
@@ -9,9 +9,9 @@
       "note": "釘書針方塊",
       "addedAt": "2026-12-24T07:23:41.276Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-24T23:26:39.520Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
