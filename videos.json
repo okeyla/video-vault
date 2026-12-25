@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T05:57:01.046Z",
+  "updatedAt": "2026-12-25T10:41:50.968Z",
   "videos": [
+    {
+      "id": "my2v25x4fp6hu",
+      "url": "https://www.threads.com/share/EOAaYj389",
+      "platform": "threads",
+      "note": "Claude關鍵斜線",
+      "addedAt": "2026-12-25T10:41:50.968Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "my2kvv92g6bht",
       "url": "https://www.threads.com/share/EJ3rwL8N_",
