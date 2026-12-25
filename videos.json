@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T02:08:46.362Z",
+  "updatedAt": "2026-12-25T03:09:52.880Z",
   "videos": [
+    {
+      "id": "my2ewxgvs1p0v",
+      "url": "https://www.instagram.com/reel/DgZFaxGpKb5",
+      "platform": "instagram",
+      "note": "石油大亨",
+      "addedAt": "2026-12-25T03:09:52.879Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "my2cqcd5k1eft",
       "url": "https://www.instagram.com/reel/DgyzGeCpQA_",
