@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T03:09:52.880Z",
+  "updatedAt": "2026-12-25T05:57:01.046Z",
   "videos": [
+    {
+      "id": "my2kvv92g6bht",
+      "url": "https://www.threads.com/share/EJ3rwL8N_",
+      "platform": "threads",
+      "note": "第一性原理的應用",
+      "addedAt": "2026-12-25T05:57:01.046Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "my2ewxgvs1p0v",
       "url": "https://www.instagram.com/reel/DgZFaxGpKb5",
