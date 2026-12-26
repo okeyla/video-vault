@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T14:08:39.989Z",
+  "updatedAt": "2026-12-26T14:46:01.011Z",
   "videos": [
+    {
+      "id": "my4j80mrczdai",
+      "url": "https://www.youtube.com/shorts/9i47z9fYmDA",
+      "platform": "youtube",
+      "note": "2x2-1",
+      "addedAt": "2026-12-26T14:46:01.011Z",
+      "addedFrom": "IMX500",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "my4hvzg5x35o7",
       "url": "https://www.youtube.com/watch?v=jMpStUamOCI",
