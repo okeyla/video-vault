@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T13:40:01.830Z",
+  "updatedAt": "2026-12-26T13:40:52.185Z",
   "videos": [
     {
       "id": "my4gqm3noqs97",
@@ -69,9 +69,9 @@
       "note": "第一性原理的應用",
       "addedAt": "2026-12-25T05:57:01.046Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-26T13:40:52.185Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
