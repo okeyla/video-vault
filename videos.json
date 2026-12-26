@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T13:38:59.504Z",
+  "updatedAt": "2026-12-26T13:39:14.968Z",
   "videos": [
     {
       "id": "my4gqm3noqs97",
@@ -81,9 +81,9 @@
       "note": "石油大亨",
       "addedAt": "2026-12-25T03:09:52.879Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-26T13:39:14.968Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
