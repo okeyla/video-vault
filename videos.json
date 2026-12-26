@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T13:38:42.635Z",
+  "updatedAt": "2026-12-26T13:38:57.459Z",
   "videos": [
     {
       "id": "my4gqm3noqs97",
@@ -45,9 +45,9 @@
       "note": "Airbnb",
       "addedAt": "2026-12-25T12:00:15.033Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-26T13:38:57.459Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
