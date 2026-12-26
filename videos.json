@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T13:39:36.927Z",
+  "updatedAt": "2026-12-26T13:39:59.526Z",
   "videos": [
     {
       "id": "my4gqm3noqs97",
@@ -57,9 +57,9 @@
       "note": "Claude關鍵斜線",
       "addedAt": "2026-12-25T10:41:50.968Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-26T13:39:59.526Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
