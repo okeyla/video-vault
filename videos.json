@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T13:39:17.191Z",
+  "updatedAt": "2026-12-26T13:39:31.392Z",
   "videos": [
     {
       "id": "my4gqm3noqs97",
@@ -93,9 +93,9 @@
       "note": "班史迪勒",
       "addedAt": "2026-12-25T02:08:46.362Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-26T13:39:31.392Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
