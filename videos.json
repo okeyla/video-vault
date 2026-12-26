@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T13:40:52.185Z",
+  "updatedAt": "2026-12-26T13:49:06.970Z",
   "videos": [
+    {
+      "id": "my4h6ucaq8u3w",
+      "url": "https://www.youtube.com/shorts/EkQgyNepteM",
+      "platform": "youtube",
+      "note": "GaN充電器",
+      "addedAt": "2026-12-26T13:49:06.970Z",
+      "addedFrom": "IMX500",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "my4gqm3noqs97",
       "url": "https://www.facebook.com/share/v/1HGSZk9q19",
