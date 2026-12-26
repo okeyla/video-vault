@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T13:38:36.296Z",
+  "updatedAt": "2026-12-26T13:38:40.490Z",
   "videos": [
     {
       "id": "my4gqm3noqs97",
@@ -33,9 +33,9 @@
       "note": "怎麼安慰",
       "addedAt": "2026-12-25T13:28:05.010Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-26T13:38:40.490Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
