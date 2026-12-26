@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T00:53:18.168Z",
+  "updatedAt": "2026-12-26T13:36:29.797Z",
   "videos": [
+    {
+      "id": "my4gqm3noqs97",
+      "url": "https://www.facebook.com/share/v/1HGSZk9q19",
+      "platform": "facebook",
+      "note": "TypeC",
+      "addedAt": "2026-12-26T13:36:29.797Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "my3ph52050lmy",
       "url": "https://www.facebook.com/share/v/1JksrFKXwq",
