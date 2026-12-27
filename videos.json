@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T01:48:07.493Z",
+  "updatedAt": "2026-12-27T01:50:25.883Z",
   "videos": [
+    {
+      "id": "my56ygkbg97hd",
+      "url": "https://www.youtube.com/watch?v=I4goGduM-Ko",
+      "platform": "youtube",
+      "note": "深入致富心態",
+      "addedAt": "2026-12-27T01:50:25.883Z",
+      "addedFrom": "IMX500",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "my56vhs5f32bd",
       "url": "https://www.youtube.com/watch?v=UO-Xh2HOR_A",
