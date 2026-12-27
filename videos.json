@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T01:54:23.502Z",
+  "updatedAt": "2026-12-27T01:55:23.230Z",
   "videos": [
     {
       "id": "my56ygkbg97hd",
@@ -93,10 +93,10 @@
       "note": "GaN充電器",
       "addedAt": "2026-12-26T13:49:06.970Z",
       "addedFrom": "IMX500",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
-      "file": null
+      "status": "downloaded",
+      "downloadedAt": "2026-12-27T01:55:23.230Z",
+      "downloadedOn": "IMX500",
+      "file": "D:\\300.Archive檔案\\VideoVault\\youtube\\2026-12-27 GaN充電器.mp4"
     },
     {
       "id": "my4gqm3noqs97",
