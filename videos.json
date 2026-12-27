@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T15:21:50.954Z",
+  "updatedAt": "2026-12-27T01:48:07.493Z",
   "videos": [
+    {
+      "id": "my56vhs5f32bd",
+      "url": "https://www.youtube.com/watch?v=UO-Xh2HOR_A",
+      "platform": "youtube",
+      "note": "深入囚徒困境",
+      "addedAt": "2026-12-27T01:48:07.493Z",
+      "addedFrom": "IMX500",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "my4kfggnr8di5",
       "url": "https://www.youtube.com/watch?v=QaFJhmrsV_w",
