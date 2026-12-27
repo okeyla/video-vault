@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T01:50:25.883Z",
+  "updatedAt": "2026-12-27T01:53:01.445Z",
   "videos": [
     {
       "id": "my56ygkbg97hd",
@@ -9,10 +9,10 @@
       "note": "深入致富心態",
       "addedAt": "2026-12-27T01:50:25.883Z",
       "addedFrom": "IMX500",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
-      "file": null
+      "status": "downloaded",
+      "downloadedAt": "2026-12-27T01:53:01.445Z",
+      "downloadedOn": "IMX500",
+      "file": "D:\\300.Archive檔案\\VideoVault\\youtube\\2026-12-27 深入致富心態.mp4"
     },
     {
       "id": "my56vhs5f32bd",
