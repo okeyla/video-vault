@@ -62,15 +62,16 @@ DEFAULT_SOURCES = [
     _site("threadster", "threads", "Threadster", "https://threadster.app/", "#url", "button[type=submit]", False),
     _site("savethr", "threads", "SaveThr", "https://savethr.com/", "#floating_outlined", "#submit-btn", False),
     _tool("threads", "ytdlp"),
-    _tool("youtube", "parabolic"),
+    _site("genyoutube", "youtube", "YTGet", "https://genyoutube.online/zh-tw2/", "#video-url-input", "#analyze-submit"),
     _tool("youtube", "ytdlp"),
+    _tool("youtube", "parabolic", False),
     _tool("other", "ytdlp"),
     _site("original", "other", "開啟原網址", "{url}"),
 ]
 
 DEFAULT_CONFIG = {
     "download_dir": "",          # 空白 = Windows「下載」資料夾；使用者指定後會記住
-    "config_version": 2,
+    "config_version": 3,
     "sources": DEFAULT_SOURCES,
     "auto_rank": True,           # 依成功率與連線狀態自動排序
     "parabolic_exe": str(PARABOLIC_DIR / "Nickvision.Parabolic.WinUI.exe"),
@@ -115,7 +116,7 @@ def load_config(resolve: bool = True) -> dict:
     if saved.get("config_version", 1) < 2 and saved.get("download_dir") == LEGACY_DOWNLOAD_DIR:
         # 舊版的預設位置不是使用者選的 → 改用新的預設（下載資料夾）
         saved["download_dir"] = ""
-    saved.pop("config_version", None)
+    use_ytget = saved.pop("config_version", 1) < 3
     saved.pop("download_dir_is_default", None)
     handlers = saved.pop("handlers", None)
     cfg.update(saved)
@@ -124,6 +125,14 @@ def load_config(resolve: bool = True) -> dict:
         for p, h in handlers.items():
             chosen = [s for s in cfg["sources"] if s["platform"] == p and s["type"] == h]
             cfg["sources"] = chosen + [s for s in cfg["sources"] if s not in chosen]
+    if use_ytget:
+        # 第 3 版：YouTube 改用 YTGet 網站，Parabolic 留作停用的備用（之後使用者可自行啟用）
+        for s in cfg["sources"]:
+            if source_key(s) == "youtube/parabolic":
+                s["enabled"] = False
+        if not any(source_key(s) == "youtube/genyoutube" for s in cfg["sources"]):
+            new = next(s for s in json.loads(json.dumps(DEFAULT_SOURCES)) if source_key(s) == "youtube/genyoutube")
+            cfg["sources"].insert(0, new)
     # 新版程式加入的內建來源，補到清單最後
     have = {source_key(s) for s in cfg["sources"]}
     cfg["sources"] += [s for s in json.loads(json.dumps(DEFAULT_SOURCES)) if source_key(s) not in have]
@@ -182,7 +191,7 @@ def save_config(new: dict) -> dict:
                 seen.add(source_key(c))
                 cleaned.append(c)
         cfg["sources"] = cleaned
-    cfg["config_version"] = 2
+    cfg["config_version"] = 3
     with FILE_LOCK:
         CONFIG_PATH.write_text(json.dumps(cfg, ensure_ascii=False, indent=2), "utf-8")
     return resolve_download_dir(cfg)

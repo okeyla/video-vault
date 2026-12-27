@@ -7,7 +7,7 @@
 │ index.html             │ ◀───────────── │ 勾選 → 依平台自動分派下載      │
 │ 貼網址 → 加入清單        │  標記「已下載」  │ FB→fdown  IG→saveclip         │
 └───────────────────────┘                 │ Threads→threadsdownloader    │
-                                          │ YouTube→Parabolic            │
+                                          │ YouTube→genyoutube.online    │
                                           └──────────────────────────────┘
 ```
 
@@ -61,7 +61,7 @@ GitHub → Settings → Developer settings → **Fine-grained tokens** → Gener
    - **yt-dlp 全自動**：背景下載到下載資料夾（依平台分子資料夾），完成後自動標記「已下載」。
    - **下載網站（FB / IG / Threads）**：自動開啟對應網站並填好網址（需安裝擴充功能，否則按 `Ctrl+V` 貼上）→ 按下載 → 回來按「✓ 完成，下一部」。
      網站不能用時按「✗ 這個不行，換 ○○」，會自動改開下一個來源。
-   - **Parabolic（YouTube）**：自動開啟 Parabolic 並複製網址 → 在 Parabolic 按新增下載 → 回來按「完成」。
+   - **Parabolic（YouTube 備用，預設停用，可到「下載來源」啟用）**：自動開啟 Parabolic 並複製網址 → 在 Parabolic 按新增下載 → 回來按「完成」。
 4. 已下載的影片在各裝置都會顯示「已下載・私人電腦」，不會重複下載或搞不清楚在哪台。
 
 ## 所有影片集中在一個地方
@@ -125,7 +125,7 @@ IG 有時需要登入才能下載：設定 → 進階的「登入 cookies 來源
 | `stats.json` | 下載來源成功率紀錄，可一起帶走 |
 
 搬到新位置或新電腦後要注意：
-- 需要安裝 **Python 3**；YouTube 要用 Parabolic 的話也要安裝（yt-dlp 會用 Parabolic 內附的）。
+- 需要安裝 **Python 3**；YouTube 預設用網站下載，不需要 Parabolic；但 yt-dlp 全自動會用 Parabolic 內附的 yt-dlp 與 ffmpeg，要用它就保留 Parabolic。
 - GitHub 設定（含 Token）存在 `local-downloader/config.json`（不會上傳到 GitHub），瀏覽器資料被 CCleaner 等清掉也不受影響；複製資料夾時一起帶走 `config.json` 就不用重設。換電腦時到「設定」貼一次**設定碼**即可。
 - `config.json` 裡的儲存資料夾若在新電腦不存在，請到「設定」重新選。
 - 之後程式有更新時，複製出去的那份不會自動更新，要重新複製。

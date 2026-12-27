@@ -476,7 +476,7 @@
       }
     } else {
       if (s.url !== '{url}') e.openedAt ??= Date.now() / 1000;
-      const w = window.open(siteTarget(s, e.v.url), 'vv_' + e.v.platform);
+      const w = window.open(siteTarget(s, VV.normalizeUrl(e.v.url)), 'vv_' + e.v.platform);
       if (!w) toast('瀏覽器擋住了彈出視窗，請允許本站開啟新分頁', true);
     }
     renderManual();
