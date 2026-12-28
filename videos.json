@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T23:07:51.207Z",
+  "updatedAt": "2026-12-28T23:08:08.897Z",
   "videos": [
     {
       "id": "my7uod6mqa2bk",
@@ -33,9 +33,9 @@
       "note": "滑雪暖身",
       "addedAt": "2026-12-28T07:23:33.834Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-28T23:08:08.897Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
