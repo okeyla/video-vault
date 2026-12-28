@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T01:47:38.215Z",
+  "updatedAt": "2026-12-28T01:48:07.495Z",
   "videos": [
     {
       "id": "my6m5sa1y04io",
@@ -21,9 +21,9 @@
       "note": "Codex全自動化辦公工作流(令狐AI)",
       "addedAt": "2026-12-28T01:33:46.829Z",
       "addedFrom": "IMX500",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-28T01:48:07.495Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
