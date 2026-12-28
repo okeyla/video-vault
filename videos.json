@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T07:26:52.689Z",
+  "updatedAt": "2026-12-28T22:29:58.078Z",
   "videos": [
+    {
+      "id": "my7uod6mqa2bk",
+      "url": "https://www.youtube.com/watch?v=ziVHiPG_qek",
+      "platform": "youtube",
+      "note": "電腦為何停留在64位元",
+      "addedAt": "2026-12-28T22:29:58.078Z",
+      "addedFrom": "IMX500",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "my6yezgxxpwdu",
       "url": "https://www.facebook.com/share/r/1AGoRD718P",
