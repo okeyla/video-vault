@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T01:33:46.829Z",
+  "updatedAt": "2026-12-28T01:43:48.074Z",
   "videos": [
+    {
+      "id": "my6m5sa1y04io",
+      "url": "https://www.youtube.com/watch?v=XB-2D7VYQ0Y",
+      "platform": "youtube",
+      "note": "藍芽_vs_wirelessUSB",
+      "addedAt": "2026-12-28T01:43:48.073Z",
+      "addedFrom": "IMX500",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "my6lswct3j923",
       "url": "https://www.youtube.com/watch?v=axzBRHXHf10",
