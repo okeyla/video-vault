@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T01:48:13.505Z",
+  "updatedAt": "2026-12-28T03:17:29.153Z",
   "videos": [
+    {
+      "id": "my6pi9j5kwczh",
+      "url": "https://www.facebook.com/share/v/1ARjBHbJXi",
+      "platform": "facebook",
+      "note": "鉚釘",
+      "addedAt": "2026-12-28T03:17:29.153Z",
+      "addedFrom": "IMX500",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "my6m5sa1y04io",
       "url": "https://www.youtube.com/watch?v=XB-2D7VYQ0Y",
