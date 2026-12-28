@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T23:11:34.156Z",
+  "updatedAt": "2026-12-28T23:11:48.900Z",
   "videos": [
     {
       "id": "my7w5fr7838dp",
@@ -9,9 +9,9 @@
       "note": "DRAM_in_SSD",
       "addedAt": "2026-12-28T23:11:14.179Z",
       "addedFrom": "IMX500",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-28T23:11:48.900Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
