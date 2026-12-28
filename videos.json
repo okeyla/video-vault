@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T23:08:12.214Z",
+  "updatedAt": "2026-12-28T23:09:02.054Z",
   "videos": [
     {
       "id": "my7uod6mqa2bk",
@@ -9,9 +9,9 @@
       "note": "電腦為何停留在64位元",
       "addedAt": "2026-12-28T22:29:58.078Z",
       "addedFrom": "IMX500",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2026-12-28T23:09:02.054Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
