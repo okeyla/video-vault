@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T07:23:33.834Z",
+  "updatedAt": "2026-12-28T07:26:52.689Z",
   "videos": [
+    {
+      "id": "my6yezgxxpwdu",
+      "url": "https://www.facebook.com/share/r/1AGoRD718P",
+      "platform": "facebook",
+      "note": "提前準備好",
+      "addedAt": "2026-12-28T07:26:52.689Z",
+      "addedFrom": "手機",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "my6yaq16cn25l",
       "url": "https://www.threads.com/share/JwtEX7Feu",
