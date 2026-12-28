@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T23:09:04.264Z",
+  "updatedAt": "2026-12-28T23:11:14.179Z",
   "videos": [
+    {
+      "id": "my7w5fr7838dp",
+      "url": "https://www.youtube.com/shorts/hbO4wDiBWCk",
+      "platform": "youtube",
+      "note": "DRAM_in_SSD",
+      "addedAt": "2026-12-28T23:11:14.179Z",
+      "addedFrom": "IMX500",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "my7uod6mqa2bk",
       "url": "https://www.youtube.com/watch?v=ziVHiPG_qek",
