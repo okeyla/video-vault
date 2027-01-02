@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T01:41:31.135Z",
+  "updatedAt": "2027-01-02T01:41:58.951Z",
   "videos": [
+    {
+      "id": "mydrapevksx0i",
+      "url": "https://www.youtube.com/watch?v=Xd57M9uNTyM",
+      "platform": "youtube",
+      "note": "理工威森_三個主流模型幫我工作",
+      "addedAt": "2027-01-02T01:41:58.951Z",
+      "addedFrom": "IMX500",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mydra3y722u74",
       "url": "https://www.youtube.com/watch?v=-rdIFimeqxw",
