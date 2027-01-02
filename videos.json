@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T01:07:21.969Z",
+  "updatedAt": "2027-01-02T01:41:31.135Z",
   "videos": [
+    {
+      "id": "mydra3y722u74",
+      "url": "https://www.youtube.com/watch?v=-rdIFimeqxw",
+      "platform": "youtube",
+      "note": "令狐AI_PPTX的skill",
+      "addedAt": "2027-01-02T01:41:31.135Z",
+      "addedFrom": "IMX500",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mydpwn9vnidqn",
       "url": "https://www.youtube.com/shorts/0j-L6yi7x8g",
