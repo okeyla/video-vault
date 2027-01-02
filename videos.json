@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T01:04:43.127Z",
+  "updatedAt": "2027-01-02T01:04:50.940Z",
   "videos": [
     {
       "id": "mydpwn9vnidqn",
@@ -93,9 +93,9 @@
       "note": "拉開髖",
       "addedAt": "2026-12-29T06:15:35.815Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2027-01-02T01:04:50.940Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
