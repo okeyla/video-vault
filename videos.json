@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T01:04:15.980Z",
+  "updatedAt": "2027-01-02T01:04:21.282Z",
   "videos": [
     {
       "id": "mydpwn9vnidqn",
@@ -81,9 +81,9 @@
       "note": "按摩技巧",
       "addedAt": "2026-12-30T03:27:49.188Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2027-01-02T01:04:21.282Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
