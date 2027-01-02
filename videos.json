@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T07:05:15.640Z",
+  "updatedAt": "2027-01-02T01:03:03.379Z",
   "videos": [
+    {
+      "id": "mydpwn9vnidqn",
+      "url": "https://www.youtube.com/shorts/0j-L6yi7x8g",
+      "platform": "youtube",
+      "note": "musk論記憶",
+      "addedAt": "2027-01-02T01:03:03.379Z",
+      "addedFrom": "IMX500",
+      "status": "pending",
+      "downloadedAt": null,
+      "downloadedOn": null,
+      "file": null
+    },
     {
       "id": "mycnelbrmdi5t",
       "url": "https://www.instagram.com/reel/DhkZwuHPC6-",
