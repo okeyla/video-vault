@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T12:13:16.743Z",
+  "updatedAt": "2027-01-02T12:13:30.698Z",
   "videos": [
     {
       "id": "myeduk3rp843j",
@@ -37,18 +37,6 @@
       "downloadedAt": "2027-01-02T01:44:14.016Z",
       "downloadedOn": "IMX500",
       "file": "D:\\300.Archive檔案\\VideoVault\\youtube\\2027-01-02 理工威森_三個主流模型幫我工作.mp4"
-    },
-    {
-      "id": "mydra3y722u74",
-      "url": "https://www.youtube.com/watch?v=-rdIFimeqxw",
-      "platform": "youtube",
-      "note": "令狐AI_PPTX的skill",
-      "addedAt": "2027-01-02T01:41:31.135Z",
-      "addedFrom": "IMX500",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
-      "file": null
     },
     {
       "id": "mydpwn9vnidqn",
