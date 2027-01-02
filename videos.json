@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T01:06:55.257Z",
+  "updatedAt": "2027-01-02T01:07:19.381Z",
   "videos": [
     {
       "id": "mydpwn9vnidqn",
@@ -297,9 +297,9 @@
       "note": "2x2-1",
       "addedAt": "2026-12-26T14:46:01.011Z",
       "addedFrom": "IMX500",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2027-01-02T01:07:19.381Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
