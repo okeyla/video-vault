@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T01:05:20.043Z",
+  "updatedAt": "2027-01-02T01:05:59.971Z",
   "videos": [
     {
       "id": "mydpwn9vnidqn",
@@ -33,9 +33,9 @@
       "note": "算數不等式",
       "addedAt": "2027-01-01T06:37:37.306Z",
       "addedFrom": "IMX500",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2027-01-02T01:05:59.971Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
