@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T12:44:45.082Z",
+  "updatedAt": "2027-01-02T12:45:19.993Z",
   "videos": [
     {
       "id": "myeduk3rp843j",
@@ -9,9 +9,9 @@
       "note": "阿諾史瓦辛格_BeUseful",
       "addedAt": "2027-01-02T12:13:16.743Z",
       "addedFrom": "IMX500",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2027-01-02T12:45:19.993Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
