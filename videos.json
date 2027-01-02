@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T01:04:23.650Z",
+  "updatedAt": "2027-01-02T01:04:39.556Z",
   "videos": [
     {
       "id": "mydpwn9vnidqn",
@@ -21,9 +21,9 @@
       "note": "牛郎聊天技巧",
       "addedAt": "2027-01-01T07:05:15.640Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2027-01-02T01:04:39.556Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
