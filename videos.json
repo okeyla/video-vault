@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T01:03:52.606Z",
+  "updatedAt": "2027-01-02T01:04:01.870Z",
   "videos": [
     {
       "id": "mydpwn9vnidqn",
@@ -57,9 +57,9 @@
       "note": "板放平",
       "addedAt": "2026-12-31T04:19:38.977Z",
       "addedFrom": "手機",
-      "status": "pending",
-      "downloadedAt": null,
-      "downloadedOn": null,
+      "status": "downloaded",
+      "downloadedAt": "2027-01-02T01:04:01.870Z",
+      "downloadedOn": "IMX500",
       "file": null
     },
     {
